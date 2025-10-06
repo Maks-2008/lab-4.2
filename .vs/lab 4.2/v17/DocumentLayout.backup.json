@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 4.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F24CA5B-1A0E-4F22-9B9B-2D3DB18A5C6C}|lab 4.2\\lab 4.2.vcxproj|C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 4.2\\lab 4.2\\lab 4.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4F24CA5B-1A0E-4F22-9B9B-2D3DB18A5C6C}|lab 4.2\\lab 4.2.vcxproj|solutionrelative:lab 4.2\\lab 4.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab 4.2.cpp",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 4.2\\lab 4.2\\lab 4.2.cpp",
+              "RelativeDocumentMoniker": "lab 4.2\\lab 4.2.cpp",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 4.2\\lab 4.2\\lab 4.2.cpp*",
+              "RelativeToolTip": "lab 4.2\\lab 4.2.cpp*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAewBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-06T17:55:11.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
